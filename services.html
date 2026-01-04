@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prometheus Tech Incorporated | Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Prometheus Tech Incorporated Home">
+        <img class="brand__logo" src="images/prometheus-logo.png" alt="Prometheus Tech Incorporated logo" width="56" height="56" />
+        <div class="brand__text">
+          <span class="brand__name">Prometheus Tech</span>
+          <span class="brand__sub">Incorporated</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryMenu">
+          <span class="sr-only">Toggle navigation</span><span aria-hidden="true">Menu</span>
+        </button>
+
+        <ul id="primaryMenu" class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="generators.html">Generators</a></li>
+          <li><a class="nav__link" aria-current="page" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="industries.html">Industries</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link nav__link--cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="svc-title">
+      <div class="container hero__inner">
+        <h1 id="svc-title" class="hero__title">Consultation, installation & lifecycle support</h1>
+        <p class="hero__lead">
+          We support domestic, commercial, transport, and specialized deployments with planning,
+          integration guidance, and service programs.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dynamic Image Gallery -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="section__title">Service gallery</h2>
+        <p class="section__lead">
+          Select a thumbnail to update the main image and caption (no page reload).
+        </p>
+
+        <div class="gallery" aria-label="Services image gallery">
+          <div class="gallery__main">
+            <img id="galleryMainImg" src="" alt="" />
+            <p id="galleryCaption" class="gallery__caption"></p>
+          </div>
+
+          <div id="galleryThumbs" class="gallery__thumbs" aria-label="Gallery thumbnails">
+            <!-- Thumbnails injected by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services list (existing content can remain) -->
+    <section class="section section--alt" aria-labelledby="svc-areas">
+      <div class="container">
+        <h2 id="svc-areas" class="section__title">Service areas</h2>
+        <ul class="list">
+          <li>Engineering consultation: requirements, load planning, feasibility</li>
+          <li>Installation & commissioning: site readiness, integration, handover</li>
+          <li>Maintenance programs: inspection scheduling and lifecycle planning</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ (simple interactive section) -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section__title">FAQ</h2>
+        <p class="section__lead">Click a question to reveal the answer.</p>
+
+        <div class="faq" role="region" aria-label="Frequently asked questions">
+          <div class="faq__item">
+            <button class="faq__q" type="button">What does a consultation include?</button>
+            <div class="faq__a">
+              We review your goals, site constraints, expected loads, and deployment timeline to define a project plan.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button">Do you support domestic and commercial deployments?</button>
+            <div class="faq__a">
+              Yes—our services cover residential installations, commercial facilities, fleet/transport applications,
+              and custom installations.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button">What happens after installation?</button>
+            <div class="faq__a">
+              We provide commissioning guidance, documentation handover, and optional maintenance planning to support
+              long-term operation.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+   <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__text">© <span id="year">2026</span> Prometheus Tech Incorporated. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prometheus Tech Incorporated | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Prometheus Tech Incorporated Home">
+        <img class="brand__logo" src="images/prometheus-logo.png" alt="Prometheus Tech Incorporated logo" width="56" height="56" />
+        <div class="brand__text">
+          <span class="brand__name">Prometheus Tech</span>
+          <span class="brand__sub">Incorporated</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryMenu">
+          <span class="sr-only">Toggle navigation</span><span aria-hidden="true">Menu</span>
+        </button>
+
+        <ul id="primaryMenu" class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="generators.html">Generators</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="industries.html">Industries</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link nav__link--cta" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="contact-title">
+      <div class="container hero__inner">
+        <h1 id="contact-title" class="hero__title">Contact / Request a Quote</h1>
+        <p class="hero__lead">Please complete the form below. You’ll get immediate feedback if something is missing.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="container">
+        <h2 id="form-title" class="section__title">Send a message</h2>
+
+        <!-- Error Summary (hidden until errors) -->
+        <div
+          id="errorSummary"
+          class="error-summary"
+          role="alert"
+          tabindex="-1"
+          hidden
+          aria-label="Form errors"
+        >
+          <h3 class="error-summary__title">Please fix the following:</h3>
+          <ul id="errorList"></ul>
+        </div>
+
+        <!-- Success Message (hidden until success) -->
+        <div id="formSuccess" class="success" role="status" tabindex="-1" hidden>
+          Your message is ready to send (demo). In production, this would submit to a server.
+        </div>
+
+        <form id="contactForm" class="form" action="#" method="post" novalidate aria-describedby="privacy-note">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required aria-describedby="fullName-error" />
+            <p id="fullName-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+            <p id="email-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option value="domestic">Domestic (Home)</option>
+              <option value="commercial">Commercial / Industrial</option>
+              <option value="transport">Transport / Fleet</option>
+              <option value="custom">Custom / Miscellaneous</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Project summary</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              aria-describedby="message-help message-error"
+              placeholder="Location, expected power needs, timeline, and constraints."
+            ></textarea>
+            <p id="message-help" class="help">Minimum 20 characters.</p>
+            <p id="message-error" class="field-error" hidden></p>
+          </div>
+
+          <button class="button" type="submit">Submit</button>
+          <p id="privacy-note" class="help">Privacy note: demo form. Add backend integration for production.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+   <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__text">© <span id="year">2026</span> Prometheus Tech Incorporated. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <script src="script.js" defer></script>
+</body>
+</html>
