@@ -358,3 +358,24 @@ textarea{ min-height: 140px; resize: vertical; }
 @media (max-width: 900px){
   .gallery__thumbs{ grid-template-columns: repeat(2, 1fr); }
 }
+
+
+/* Make hidden panels truly hidden when JS uses [hidden] */
+[hidden] { display: none !important; }
+
+/* Improve thumb focus visibility */
+.thumb:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* FAQ spacing */
+.faq { display: grid; gap: 12px; }
+
+/* Error state styling (optional but helpful) */
+input[aria-invalid="true"],
+textarea[aria-invalid="true"],
+select[aria-invalid="true"]{
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.15);
+}

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Prometheus Tech Incorporated | Services</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -21,13 +21,14 @@
 
       <nav class="nav" aria-label="Primary navigation">
         <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryMenu">
-          <span class="sr-only">Toggle navigation</span><span aria-hidden="true">Menu</span>
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true">Menu</span>
         </button>
 
         <ul id="primaryMenu" class="nav__list">
-          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="../index.html">Home</a></li>
           <li><a class="nav__link" href="generators.html">Generators</a></li>
-          <li><a class="nav__link" aria-current="page" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
           <li><a class="nav__link" href="industries.html">Industries</a></li>
           <li><a class="nav__link" href="about.html">About</a></li>
           <li><a class="nav__link nav__link--cta" href="contact.html">Contact</a></li>
@@ -47,26 +48,33 @@
       </div>
     </section>
 
-    <!-- Dynamic Image Gallery -->
-    <section class="section" aria-labelledby="gallery-title">
-      <div class="container">
-        <h2 id="gallery-title" class="section__title">Service gallery</h2>
-        <p class="section__lead">
-          Select a thumbnail to update the main image and caption (no page reload).
-        </p>
+      <!-- Dynamic Image Gallery -->
+      <section class="section" aria-labelledby="gallery-title">
+        <div class="container">
+          <h2 id="gallery-title" class="section__title">Service gallery</h2>
+          <p class="section__lead">
+            Select a thumbnail to update the main image and caption (no page reload).
+          </p>
 
-        <div class="gallery" aria-label="Services image gallery">
-          <div class="gallery__main">
-            <img id="galleryMainImg" src="" alt="" />
-            <p id="galleryCaption" class="gallery__caption"></p>
-          </div>
+          <div class="gallery" aria-label="Services image gallery">
+            <figure class="gallery__main" aria-live="polite">
+              <img id="galleryMainImg" src="" alt="" />
+              <figcaption id="galleryCaption" class="gallery__caption"></figcaption>
+            </figure>
 
-          <div id="galleryThumbs" class="gallery__thumbs" aria-label="Gallery thumbnails">
-            <!-- Thumbnails injected by JavaScript -->
+            <div
+              id="galleryThumbs"
+              class="gallery__thumbs"
+              aria-label="Gallery thumbnails"
+            >
+              <!-- Thumbnails injected by JavaScript -->
+              <noscript>
+                <p class="help">Enable JavaScript to use the interactive gallery.</p>
+              </noscript>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
     <!-- Services list (existing content can remain) -->
     <section class="section section--alt" aria-labelledby="svc-areas">
@@ -121,6 +129,6 @@
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script defer src="../assets/js/main.js"></script>
 </body>
 </html>
